@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Exclude seed data files
+app/src/main/java/com/hostelapp/laundrynest/data/StaffSeed.kt
+app/src/main/java/com/hostelapp/laundrynest/data/StudentSeed.kt
+
+# Exclude Firebase configuration
+app/google-services.json
+
+# Exclude nested old project copy
+/LaundryNest/
+
+# Exclude Android Studio settings
+/.idea/
+
+# Exclude Android Studio project settings
+/.idea/

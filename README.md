@@ -1,3 +1,60 @@
+# LaundryNest
+
+**LaundryNest** is a hostel laundry management app for universities, built with **Kotlin, Jetpack Compose (Material 3) and Firebase**. It replaces the paper carbon-copy token and the WhatsApp "clothes are back" message with QR codes, digital tokens, live tracking and personal messages.
+
+## The problem it solves
+Students hand over clothes at their hostel's laundry room on fixed days for each block. With paper tokens, students cannot see where their clothes are, staff waste time writing tokens and typing roll numbers, queues build up, and there is no record for missing items or complaints.
+
+## How it works
+1. A student shows the **QR code** on their Profile tab.
+2. Hostel staff **scan it**, choose the clothes received, and create a **digital token**.
+3. The student instantly gets a **personal message** with the token, the items, the staff member's name and the expected return dates.
+4. Staff move the token through **Submitted, In laundry, Returned to hostel and Collected**, and the student sees every step live.
+
+## Three roles
+- **Student** (100 sample students: 55 boys in Boys Hostel 1 to 12, 45 girls in Girls Hostel 1 to 10). Registration numbers start with 123/124 for boys and 125/126 for girls.
+- **Hostel staff** (22 sample staff, one for each hostel). Each sees and serves only their own hostel.
+- **Admin** (one for the whole university) with full access to every hostel, student and staff member.
+
+## Student features
+- Home with today's drop-off status, next drop-off date, latest announcement, "your clothes are back" banner and active orders with a tracking timeline.
+- Block schedule: Block A on Monday and Thursday, Block B on Tuesday and Friday, Block C on Wednesday and Saturday. Sunday is closed.
+- Tokens list with items, dates and status, plus **Report a problem** for missing, wrong or damaged clothes, and a list of the student's complaints.
+- **Personal QR code** on the Profile tab.
+- **Bell icon with unread count** for personal messages, plus an Alerts tab.
+- Phone notifications for new messages and announcements.
+- Side menu: Ask LaundryNest (AI), Calendar, Announcements, Rules and FAQ, Contact laundry office (call button), Send feedback (star rating), Change password, About, and Log out with a confirmation.
+
+## Staff features
+- **Today:** welcome card, the block accepted today, quick buttons and number tiles (submitted today, waiting to go out, in laundry, ready for pickup, open complaints).
+- **New token:** scan the student's QR code (or type the number), check the student's name, hostel, block and room, choose the clothes from a **boys' or girls' clothes list**, and create the token. The counts reset for every new student, and a "Scan next student" button speeds up queues.
+- **Tokens:** search, filter by status, one-tap next step (Send to laundry, Mark returned to hostel, Mark collected) and **Send all new tokens to laundry**.
+- **Complaints:** review and **Mark resolved**, and the student is told automatically.
+- Post and delete **announcements**, read **student feedback** with the average rating, and use the **AI assistant** and a work-focused **calendar**.
+
+## Admin features
+- **Overview** with totals for students, staff, tokens and complaints.
+- **Users:** add a student or staff member, search, **Reset password** (for forgotten passwords) and **Remove** a user.
+- **Import students** and **Import hostel staff** with one button each, and **Reset all student data** to start fresh.
+- Sees all tokens and complaints of every hostel, can create tokens as an exception, posts announcements, reads feedback, and uses the AI assistant and calendar.
+
+## Rules the app enforces
+- Staff can only create a token for a student whose **block is scheduled today** (the admin can make an exception).
+- Staff can only serve students of **their own hostel**.
+- **3 to 10 items** per token, and **one token per student per day**.
+- Clothes come back in about **3 to 6 days**, and the expected dates are shown to the student.
+
+## Also included
+- **AI assistant** (Google Gemini through Firebase AI Logic) for students, staff and admin. It answers any question, replies in English, Hindi or Punjabi, and knows the user's laundry details.
+- **Calendar** with any month, and the drop-off schedule coloured for this week and next week only.
+- **Announcements**, **complaints**, **feedback**, and **Rules and FAQ**.
+- A modern teal design with **light and dark mode**, a side menu and bottom tabs.
+
+## Technology
+Kotlin, Jetpack Compose, Material 3, MVVM with StateFlow, Firebase Authentication, Cloud Firestore with role-based security rules, Firebase AI Logic (Gemini), ML Kit code scanner, ZXing and Android notifications. Minimum SDK 26.
+
+## Screenshots
+
 <img width="220" alt="splash screen" src="https://github.com/user-attachments/assets/f534bd2f-bf60-4caa-b3d6-659bcb88abb6" />
 <img width="220" alt="Login" src="https://github.com/user-attachments/assets/54ab120a-d3b5-47a9-be2d-c68c9e0bd66e" />
 <img width="220" alt="StudentDashboard1" src="https://github.com/user-attachments/assets/c4522a3a-306c-42cf-8584-6d04a383410a" />

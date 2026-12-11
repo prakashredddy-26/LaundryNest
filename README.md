@@ -12,7 +12,7 @@ Students hand over clothes at their hostel's laundry room on fixed days for each
 4. Staff move the token through **Submitted, In laundry, Returned to hostel and Collected**, and the student sees every step live.
 
 ## Three roles
-- **Student** (100 sample students: 55 boys in Boys Hostel 1 to 12, 45 girls in Girls Hostel 1 to 10). Registration numbers start with 123/124 for boys and 125/126 for girls.
+- **Student** (100 sample students: 55 boys in Boys Hostel 1 to 12, 45 girls in Girls Hostel 1 to 10). Registration numbers start with 123/124 for boys and girls.
 - **Hostel staff** (22 sample staff, one for each hostel). Each sees and serves only their own hostel.
 - **Admin** (one for the whole university) with full access to every hostel, student and staff member.
 
